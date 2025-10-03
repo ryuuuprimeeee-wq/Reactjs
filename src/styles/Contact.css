@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#contact {
+  background: #dedede;
+  margin-bottom: 0;
+  padding: 0px 0;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;  
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px; 
+  box-sizing: border-box;
+  background: #dedede;
+}
+
+.footer-section {
+  width: 22%;       
+  margin-bottom: 10px; /* lebih kecil */
+  box-sizing: border-box;
+}
+
+.footer-section h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Copyright */
+.footer-bottom {
+  text-align: center;
+  background: #fff;
+  padding: 10px 0; /* kecilkan padding */
+  font-size: 14px;
+}
+
+
+/* RESPONSIVE - untuk layar kecil */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column; /* susun ke bawah */
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;   /* 👈 full lebar saat mobile */
+    margin-bottom: 20px;
+  }
+}
