@@ -15,6 +15,7 @@ import '../styles/Home.css'
 import '../styles/Partners.css'
 import '../styles/Course.css'
 import '../styles/Contact.css'
+import '../index.css'
 
 function Home() {
   return (
